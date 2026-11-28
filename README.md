@@ -7,6 +7,36 @@ The objective is to help farmers interpret agricultural information and make mor
 
 ---
 
+## 📸 Application Screenshots
+
+The following screenshots showcase the application's interface and its agricultural intelligence modules.
+
+### 1. Overview Dashboard
+
+![Krishi Sahyog Dashboard](Screenshots/dashboard.jpg)
+
+### 2. Soil Health Advisory
+
+![Soil Health Advisory](screenshots/soil-advisory.jpg)
+
+### 3. Weather Advisory
+
+![Weather Advisory](screenshots/weather-advisory.jpg)
+
+### 4. Satellite Vegetation Analysis
+
+![Satellite Vegetation Analysis](screenshots/satellite-imagery.jpg)
+
+### 5. Krishi Sahyog Intelligence Core
+
+![Krishi Sahyog Intelligence Core](screenshots/intelligence-core.jpg)
+
+### 6. AI Farmer Assistant
+
+![AI Farmer Assistant](screenshots/farmer-assistant.jpg)
+
+---
+
 ## ✨ Features
 
 ### 1. Crop Disease Detection
@@ -139,6 +169,14 @@ Krishi_Sahyog/
 │   ├── package.json
 │   ├── package-lock.json
 │   └── vite.config.js
+│
+├── screenshots/
+│   ├── dashboard.jpg
+│   ├── soil-advisory.jpg
+│   ├── weather-advisory.jpg
+│   ├── satellite-analysis.jpg
+│   ├── intelligence-core.jpg
+│   └── farmer-assistant.jpg
 │
 ├── INSTALL.txt
 ├── INSTALL-KRS-DISEASE-MODULE.txt
