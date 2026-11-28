@@ -17,23 +17,23 @@ The following screenshots showcase the application's interface and its agricultu
 
 ### 2. Soil Health Advisory
 
-![Soil Health Advisory](screenshots/soil-advisory.png)
+![Soil Health Advisory](Screenshots/soil-advisory.png)
 
 ### 3. Weather Advisory
 
-![Weather Advisory](screenshots/weather-advisory.png)
+![Weather Advisory](Screenshots/weather-advisory.png)
 
 ### 4. Satellite Vegetation Analysis
 
-![Satellite Vegetation Analysis](screenshots/satellite-imagery.png)
+![Satellite Vegetation Analysis](Screenshots/satellite-imagery.png)
 
 ### 5. Krishi Sahyog Intelligence Core
 
-![Krishi Sahyog Intelligence Core](screenshots/intelligence-core.png)
+![Krishi Sahyog Intelligence Core](Screenshots/intelligence-core.png)
 
 ### 6. AI Farmer Assistant
 
-![AI Farmer Assistant](screenshots/farmer-assistant.png)
+![AI Farmer Assistant](Screenshots/farmer-assistant.png)
 
 ---
 
